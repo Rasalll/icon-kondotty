@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+
+  --color-primary: #006a61;
+  --color-primary-container: #3abfb1;
+  --color-on-primary-container: #004942;
+  --color-secondary: #1c6296;
+  --color-secondary-container: #8cc6ff;
+  --color-on-secondary-container: #005283;
+  --color-tertiary: #755b00;
+  --color-tertiary-container: #d1a720;
+  --color-on-tertiary-container: #503e00;
+  --color-background: #fcf8ff;
+  --color-on-background: #1a1a2e;
+  --color-surface-container-low: #f5f2ff;
+  --color-surface-container-high: #e8e5ff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom scrollbar and animations */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fcf8ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #cee5ff;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1c6296;
+}

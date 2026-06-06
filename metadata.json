@@ -1,0 +1,6 @@
+{
+  "name": "Icon Tuition Center",
+  "description": "Comprehensive academic coaching center for SSLC, Plus One, and Plus Two sciences and commerce in Kerala, featuring interactive courses, active inquiry tracking, and rich visual galleries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
